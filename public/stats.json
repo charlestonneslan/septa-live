@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T17:20:24.338Z",
-  "totalSnapshots": 1693,
+  "generatedAt": "2026-12-06T23:29:48.418Z",
+  "totalSnapshots": 1694,
   "coverageStart": "2026-06-14T20:11:09.217Z",
   "headline": {
-    "ts": "2026-12-06T17:20:24.314Z",
-    "trainsInService": 17,
-    "onTimePct": 29.4,
-    "avgDelay": 7.65,
-    "majorDelays": 4
+    "ts": "2026-12-06T23:29:48.383Z",
+    "trainsInService": 18,
+    "onTimePct": 33.3,
+    "avgDelay": 63.06,
+    "majorDelays": 6
   },
   "lines": [
     {
@@ -19,45 +19,38 @@
     },
     {
       "line": "NOR",
-      "avgTrainsPerSample": 2.3,
-      "onTimePct": 63.3,
-      "avgDelay": 68.83,
-      "majorDelays": 3
+      "avgTrainsPerSample": 2.2,
+      "onTimePct": 62.1,
+      "avgDelay": 71.1,
+      "majorDelays": 2
+    },
+    {
+      "line": "WIL",
+      "avgTrainsPerSample": 2.4,
+      "onTimePct": 59.1,
+      "avgDelay": 50.86,
+      "majorDelays": 4
     },
     {
       "line": "AIR",
       "avgTrainsPerSample": 2,
-      "onTimePct": 61.5,
-      "avgDelay": 79.19,
+      "onTimePct": 57.7,
+      "avgDelay": 79.27,
       "majorDelays": 3
-    },
-    {
-      "line": "WIL",
-      "avgTrainsPerSample": 2.6,
-      "onTimePct": 57.1,
-      "avgDelay": 53.19,
-      "majorDelays": 4
     },
     {
       "line": "TRE",
       "avgTrainsPerSample": 2.5,
-      "onTimePct": 53.1,
-      "avgDelay": 7.66,
-      "majorDelays": 6
+      "onTimePct": 54.5,
+      "avgDelay": 6.85,
+      "majorDelays": 5
     },
     {
-      "line": "PAO",
-      "avgTrainsPerSample": 3.1,
-      "onTimePct": 52.5,
-      "avgDelay": 31.2,
-      "majorDelays": 11
-    },
-    {
-      "line": "WTR",
-      "avgTrainsPerSample": 2.3,
-      "onTimePct": 50,
-      "avgDelay": 6.03,
-      "majorDelays": 8
+      "line": "FOX",
+      "avgTrainsPerSample": 1.4,
+      "onTimePct": 53.8,
+      "avgDelay": 79.54,
+      "majorDelays": 2
     },
     {
       "line": "CHW",
@@ -67,39 +60,46 @@
       "majorDelays": 3
     },
     {
-      "line": "FOX",
-      "avgTrainsPerSample": 1.5,
-      "onTimePct": 50,
-      "avgDelay": 86.17,
-      "majorDelays": 2
+      "line": "PAO",
+      "avgTrainsPerSample": 3,
+      "onTimePct": 48.7,
+      "avgDelay": 32.05,
+      "majorDelays": 11
     },
     {
-      "line": "WAR",
-      "avgTrainsPerSample": 2.8,
-      "onTimePct": 43.2,
-      "avgDelay": 164.65,
-      "majorDelays": 8
-    },
-    {
-      "line": "CHE",
-      "avgTrainsPerSample": 2.1,
-      "onTimePct": 36,
-      "avgDelay": 46.36,
+      "line": "WTR",
+      "avgTrainsPerSample": 2.3,
+      "onTimePct": 46.9,
+      "avgDelay": 7.34,
       "majorDelays": 10
     },
     {
+      "line": "CHE",
+      "avgTrainsPerSample": 2.2,
+      "onTimePct": 37.5,
+      "avgDelay": 47.67,
+      "majorDelays": 9
+    },
+    {
       "line": "LAN",
-      "avgTrainsPerSample": 4,
-      "onTimePct": 33.9,
-      "avgDelay": 183.39,
-      "majorDelays": 17
+      "avgTrainsPerSample": 4.1,
+      "onTimePct": 36.8,
+      "avgDelay": 197.42,
+      "majorDelays": 18
+    },
+    {
+      "line": "WAR",
+      "avgTrainsPerSample": 2.9,
+      "onTimePct": 36.8,
+      "avgDelay": 161.42,
+      "majorDelays": 10
     },
     {
       "line": "MED",
-      "avgTrainsPerSample": 4.6,
-      "onTimePct": 17.2,
-      "avgDelay": 581.11,
-      "majorDelays": 43
+      "avgTrainsPerSample": 4.5,
+      "onTimePct": 17.5,
+      "avgDelay": 590.05,
+      "majorDelays": 42
     }
   ],
   "hourly": [
@@ -183,9 +183,9 @@
     },
     {
       "hour": 13,
-      "onTimePct": 40,
-      "avgDelay": 6.15,
-      "samples": 1
+      "onTimePct": null,
+      "avgDelay": 0,
+      "samples": 0
     },
     {
       "hour": 14,
@@ -213,9 +213,9 @@
     },
     {
       "hour": 18,
-      "onTimePct": null,
-      "avgDelay": 0,
-      "samples": 0
+      "onTimePct": 33.3,
+      "avgDelay": 63.06,
+      "samples": 1
     },
     {
       "hour": 19,
