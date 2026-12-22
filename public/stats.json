@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T00:56:46.601Z",
-  "totalSnapshots": 1737,
+  "generatedAt": "2026-12-22T07:16:33.710Z",
+  "totalSnapshots": 1738,
   "coverageStart": "2026-06-14T20:11:09.217Z",
   "headline": {
-    "ts": "2026-12-22T00:56:46.572Z",
-    "trainsInService": 29,
-    "onTimePct": 51.7,
-    "avgDelay": 140.62,
-    "majorDelays": 5
+    "ts": "2026-12-22T07:16:33.687Z",
+    "trainsInService": 5,
+    "onTimePct": 0,
+    "avgDelay": 800.2,
+    "majorDelays": 4
   },
   "lines": [
     {
@@ -26,17 +26,17 @@
     },
     {
       "line": "MED",
-      "avgTrainsPerSample": 2.2,
-      "onTimePct": 59.6,
-      "avgDelay": 80.33,
-      "majorDelays": 11
+      "avgTrainsPerSample": 2.1,
+      "onTimePct": 58.5,
+      "avgDelay": 97.66,
+      "majorDelays": 12
     },
     {
       "line": "WAR",
       "avgTrainsPerSample": 2.7,
-      "onTimePct": 55.4,
-      "avgDelay": 125.77,
-      "majorDelays": 13
+      "onTimePct": 53.7,
+      "avgDelay": 151.84,
+      "majorDelays": 15
     },
     {
       "line": "WIL",
@@ -46,13 +46,6 @@
       "majorDelays": 6
     },
     {
-      "line": "PAO",
-      "avgTrainsPerSample": 3.2,
-      "onTimePct": 53.2,
-      "avgDelay": 95.83,
-      "majorDelays": 19
-    },
-    {
       "line": "CHE",
       "avgTrainsPerSample": 2.2,
       "onTimePct": 53.1,
@@ -60,10 +53,17 @@
       "majorDelays": 9
     },
     {
+      "line": "PAO",
+      "avgTrainsPerSample": 3.1,
+      "onTimePct": 52.6,
+      "avgDelay": 107.41,
+      "majorDelays": 20
+    },
+    {
       "line": "LAN",
-      "avgTrainsPerSample": 3.6,
-      "onTimePct": 48.4,
-      "avgDelay": 59.94,
+      "avgTrainsPerSample": 3.5,
+      "onTimePct": 47.9,
+      "avgDelay": 59.35,
       "majorDelays": 22
     },
     {
@@ -110,9 +110,9 @@
     },
     {
       "hour": 2,
-      "onTimePct": null,
-      "avgDelay": 0,
-      "samples": 0
+      "onTimePct": 0,
+      "avgDelay": 800.2,
+      "samples": 1
     },
     {
       "hour": 3,
@@ -224,9 +224,9 @@
     },
     {
       "hour": 21,
-      "onTimePct": 62.5,
-      "avgDelay": 3.13,
-      "samples": 1
+      "onTimePct": null,
+      "avgDelay": 0,
+      "samples": 0
     },
     {
       "hour": 22,
