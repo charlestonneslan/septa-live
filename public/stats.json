@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-26T03:12:47.727Z",
-  "totalSnapshots": 1754,
+  "generatedAt": "2026-12-26T09:57:44.806Z",
+  "totalSnapshots": 1755,
   "coverageStart": "2026-06-14T20:11:09.217Z",
   "headline": {
-    "ts": "2026-12-26T03:12:47.698Z",
-    "trainsInService": 13,
-    "onTimePct": 61.5,
-    "avgDelay": 156.85,
-    "majorDelays": 3
+    "ts": "2026-12-26T09:57:44.763Z",
+    "trainsInService": 4,
+    "onTimePct": 50,
+    "avgDelay": 3,
+    "majorDelays": 0
   },
   "lines": [
     {
@@ -20,8 +20,8 @@
     {
       "line": "WIL",
       "avgTrainsPerSample": 2.2,
-      "onTimePct": 68.4,
-      "avgDelay": 80.95,
+      "onTimePct": 66.7,
+      "avgDelay": 79,
       "majorDelays": 5
     },
     {
@@ -55,8 +55,8 @@
     {
       "line": "WAR",
       "avgTrainsPerSample": 2.5,
-      "onTimePct": 53.2,
-      "avgDelay": 116.08,
+      "onTimePct": 53.1,
+      "avgDelay": 112.53,
       "majorDelays": 15
     },
     {
@@ -67,10 +67,17 @@
       "majorDelays": 25
     },
     {
+      "line": "AIR",
+      "avgTrainsPerSample": 2,
+      "onTimePct": 45.1,
+      "avgDelay": 101.76,
+      "majorDelays": 11
+    },
+    {
       "line": "LAN",
       "avgTrainsPerSample": 3,
-      "onTimePct": 45.8,
-      "avgDelay": 66.52,
+      "onTimePct": 45.1,
+      "avgDelay": 67.32,
       "majorDelays": 17
     },
     {
@@ -79,13 +86,6 @@
       "onTimePct": 44.4,
       "avgDelay": 225.33,
       "majorDelays": 7
-    },
-    {
-      "line": "AIR",
-      "avgTrainsPerSample": 2,
-      "onTimePct": 44,
-      "avgDelay": 103.76,
-      "majorDelays": 11
     },
     {
       "line": "CHW",
@@ -105,9 +105,9 @@
   "hourly": [
     {
       "hour": 0,
-      "onTimePct": 25,
-      "avgDelay": 501.75,
-      "samples": 1
+      "onTimePct": null,
+      "avgDelay": 0,
+      "samples": 0
     },
     {
       "hour": 1,
@@ -129,9 +129,9 @@
     },
     {
       "hour": 4,
-      "onTimePct": null,
-      "avgDelay": 0,
-      "samples": 0
+      "onTimePct": 50,
+      "avgDelay": 3,
+      "samples": 1
     },
     {
       "hour": 5,
